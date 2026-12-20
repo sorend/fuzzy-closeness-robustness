@@ -78,3 +78,18 @@ roughly four hours on a laptop. Individual steps can be run directly, e.g.
 ```bash
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 QGC_WORKERS=2 uv run python experiments/exp1b_fixed_target.py
 ```
+
+## Citing
+
+If you use this repository, please cite the manuscript:
+
+Davidsen, S. A., & Sreedevi, E. (2026). *What does a stable closeness ranking recover? Quantifier-guided closeness in noisy networks*. Manuscript as submitted.
+
+```bibtex
+@misc{davidsen2026stable,
+  author       = {Davidsen, S. A. and Sreedevi, E.},
+  title        = {What does a stable closeness ranking recover? Quantifier-guided closeness in noisy networks},
+  year         = {2026},
+  note         = {Manuscript as submitted}
+}
+```
