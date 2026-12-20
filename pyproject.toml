@@ -1,0 +1,28 @@
+[project]
+name = "robust-qgc"
+version = "0.1.0"
+description = "Quantifier-guided closeness (QGC) centrality for incomplete, noisy and uncertain networks: exact reach-curve QGC, perturbation bounds, CVaR ranking on uncertain graphs, adversarial breakdown, and an observed-graph perturbation bootstrap selector."
+authors = [
+    { name = "Soren A D", email = "soren@hamisoke.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pytest>=9.2.0",
+    "python-igraph>=1.0.0",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest-cov>=7.1.0",
+]

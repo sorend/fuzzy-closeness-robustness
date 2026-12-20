@@ -1,0 +1,7 @@
+{
+  "original_table_selection": "exp1_error_injection.py selects p* = argmax over the 10-point power grid of the 24-network mean, separately for every scenario (11) and separately for J5 and RBO, using the same network-level means that enter the Wilcoxon test (in-sample, once per scenario x metric; not per network).",
+  "bold_in_table": "argmax over displayed geometric-closeness columns per row (descriptive).",
+  "test_unit": "24 network-level means (10 replicates averaged within network).",
+  "replicates": "10 per (network, scenario); seeds 10000 + 100*network_index + scenario_index.",
+  "confirmatory_family": "fixed r^0.25 and LONO-selected vs harmonic, J5 and RBO, 11 scenarios (44 tests), Holm."
+}

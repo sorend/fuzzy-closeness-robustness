@@ -1,0 +1,38 @@
+# --- Python -----------------------------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Test, coverage and lint caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Data --------------------------------------------------------------------
+# Downloaded raw datasets and derived caches are reproducible via data/download_datasets.py.
+data/raw/
+data/cache/
+
+# LaTeX table rows written by some analysis scripts; not distributed.
+results/**/*.tex
+
+# --- Editors and OS ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# --- Local environment ---------------------------------------------------------
+.env
+.env.*
